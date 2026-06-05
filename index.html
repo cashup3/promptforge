@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PromptForge — the complete course package to master AI prompt engineering. Learn to write prompts that get world-class results from any AI model." />
+  <title>PromptForge — Master the Art of AI Prompting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated 3D background canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">PromptForge</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">What you'll learn</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#pricing" class="btn btn--ghost">Sign in</a>
+        <a href="#" class="btn btn--primary" data-buy="Complete Package">Get the course</a>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__3d" id="hero-3d" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill reveal">New · 2026 Edition · Updated for GPT-5 &amp; Claude Opus</span>
+          <h1 class="reveal">Write prompts that make AI work like <span class="grad">magic</span>.</h1>
+          <p class="lead reveal">PromptForge is the complete, project-based course package that turns you into a confident prompt engineer — from first principles to advanced agentic workflows. No fluff. Just frameworks that work.</p>
+          <div class="hero__cta reveal">
+            <a href="#" class="btn btn--primary btn--lg" data-buy="Complete Package">Get instant access</a>
+            <a href="#curriculum" class="btn btn--ghost btn--lg">Preview curriculum</a>
+          </div>
+          <div class="hero__trust reveal">
+            <div class="stars" aria-label="Rated 4.9 out of 5">★★★★★</div>
+            <span>Loved by <strong>12,400+</strong> builders, marketers &amp; founders</span>
+          </div>
+        </div>
+        <div class="hero__spacer" aria-hidden="true"></div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-hint__line"></div>
+      </div>
+    </section>
+
+    <!-- Logos / trust bar -->
+    <section class="marquee" aria-label="Trusted by teams from">
+      <div class="marquee__track">
+        <span>NEBULA AI</span><span>·</span><span>Northwind</span><span>·</span><span>Lumen Labs</span><span>·</span><span>Vertex</span><span>·</span><span>BrightField</span><span>·</span><span>Quanta</span><span>·</span><span>Hyperdraft</span><span>·</span>
+        <span>NEBULA AI</span><span>·</span><span>Northwind</span><span>·</span><span>Lumen Labs</span><span>·</span><span>Vertex</span><span>·</span><span>BrightField</span><span>·</span><span>Quanta</span><span>·</span><span>Hyperdraft</span><span>·</span>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">What you'll learn</span>
+          <h2>Everything you need to go from prompt-curious to prompt-confident</h2>
+          <p class="muted">Nine modules of practical, copy-paste-ready frameworks — each one built around real tasks you'll actually do.</p>
+        </div>
+        <div class="features">
+          <article class="card reveal">
+            <div class="card__icon">◆</div>
+            <h3>Mental models first</h3>
+            <p>Understand how LLMs actually read your words so you can predict and shape their output every time.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">⬡</div>
+            <h3>The C.R.A.F.T. framework</h3>
+            <p>A repeatable structure — Context, Role, Action, Format, Tone — for prompts that hit on the first try.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">✦</div>
+            <h3>Chain-of-thought &amp; reasoning</h3>
+            <p>Unlock step-by-step reasoning, self-critique, and verification loops for complex problem solving.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">▣</div>
+            <h3>Prompt templates library</h3>
+            <p>120+ battle-tested templates for writing, coding, research, marketing, and data analysis.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">⟁</div>
+            <h3>Agentic &amp; multi-step</h3>
+            <p>Design prompts that plan, use tools, and orchestrate multi-agent workflows that get real work done.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">◈</div>
+            <h3>Model-specific tactics</h3>
+            <p>What changes between GPT, Claude, and Gemini — and how to get the best from each one.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Product showcase -->
+    <section class="section showcase" id="showcase">
+      <div class="container showcase__grid">
+        <div class="showcase__visual" id="package-3d" aria-hidden="true"></div>
+        <div class="showcase__copy reveal">
+          <span class="eyebrow">The complete package</span>
+          <h2>One package. Everything you need to master prompting.</h2>
+          <ul class="ticklist">
+            <li>9 in-depth modules &middot; 6+ hours of video</li>
+            <li>120+ ready-to-use prompt templates</li>
+            <li>Hands-on workbook &amp; real-world projects</li>
+            <li>Private community &amp; monthly live Q&amp;A</li>
+            <li>Lifetime updates as models evolve</li>
+            <li>Certificate of completion</li>
+          </ul>
+          <a href="#" class="btn btn--primary btn--lg" data-buy="Complete Package">Claim your copy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section class="section" id="curriculum">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Curriculum</span>
+          <h2>The full learning path</h2>
+          <p class="muted">Structured so each module builds on the last. Start as a beginner, finish building agentic systems.</p>
+        </div>
+        <div class="curriculum">
+          <div class="module reveal"><span class="module__no">01</span><div><h3>Foundations of how AI reads prompts</h3><p>Tokens, context windows, temperature, and the anatomy of a great prompt.</p></div></div>
+          <div class="module reveal"><span class="module__no">02</span><div><h3>The C.R.A.F.T. framework</h3><p>Build prompts with structure so results are consistent and controllable.</p></div></div>
+          <div class="module reveal"><span class="module__no">03</span><div><h3>Roles, personas &amp; tone control</h3><p>Make the AI an expert collaborator that writes in exactly your voice.</p></div></div>
+          <div class="module reveal"><span class="module__no">04</span><div><h3>Reasoning &amp; chain-of-thought</h3><p>Get the model to think before it answers — and to check its own work.</p></div></div>
+          <div class="module reveal"><span class="module__no">05</span><div><h3>Formatting &amp; structured output</h3><p>JSON, tables, markdown — get clean output you can use in real workflows.</p></div></div>
+          <div class="module reveal"><span class="module__no">06</span><div><h3>Few-shot &amp; example-driven prompting</h3><p>Teach the model by example to dramatically boost accuracy.</p></div></div>
+          <div class="module reveal"><span class="module__no">07</span><div><h3>Prompting for code &amp; data</h3><p>Debug, refactor, analyze datasets, and ship faster with AI pair-programming.</p></div></div>
+          <div class="module reveal"><span class="module__no">08</span><div><h3>Agentic &amp; tool-using prompts</h3><p>Plans, tools, and multi-step automation that completes real tasks.</p></div></div>
+          <div class="module reveal"><span class="module__no">09</span><div><h3>Capstone projects</h3><p>Apply everything to three portfolio-ready builds with full walkthroughs.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal"><strong data-count="12400">12,400+</strong><span>Students enrolled</span></div>
+        <div class="stat reveal"><strong data-count="120">120+</strong><span>Prompt templates</span></div>
+        <div class="stat reveal"><strong>4.9/5</strong><span>Average rating</span></div>
+        <div class="stat reveal"><strong>Lifetime</strong><span>Access &amp; updates</span></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Loved by builders</span>
+          <h2>People ship better work after PromptForge</h2>
+        </div>
+        <div class="testimonials">
+          <figure class="quote reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>"I cut my content production time in half. The C.R.A.F.T. framework alone was worth the price ten times over."</blockquote>
+            <figcaption><span class="avatar">MA</span><div><strong>Maya Adeyemi</strong><small>Content Lead, Lumen Labs</small></div></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Finally a course that's practical. I went from random prompts to building agentic workflows for my startup in a weekend."</blockquote>
+            <figcaption><span class="avatar">JT</span><div><strong>Jonas Thorne</strong><small>Founder, Hyperdraft</small></div></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The template library is my secret weapon at work. My manager thinks I hired an assistant."</blockquote>
+            <figcaption><span class="avatar">RK</span><div><strong>Riya Kapoor</strong><small>Marketing Manager, Vertex</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2>One simple package. Lifetime access.</h2>
+          <p class="muted">No subscriptions. Pay once, own it forever — including every future update.</p>
+        </div>
+        <div class="plans">
+          <article class="plan reveal">
+            <h3 class="plan__name">Starter</h3>
+            <p class="plan__desc">The essentials to start writing better prompts today.</p>
+            <div class="plan__price"><span class="amount">$499</span><span class="period">one-time</span></div>
+            <ul class="plan__list">
+              <li>Modules 1–4</li>
+              <li>40 starter templates</li>
+              <li>Community access</li>
+              <li>6 months of updates</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block" data-buy="Starter">Choose Starter</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Most popular</span>
+            <h3 class="plan__name">Complete Package</h3>
+            <p class="plan__desc">Everything, forever. The full PromptForge experience.</p>
+            <div class="plan__price"><span class="amount">$799</span><span class="period">one-time</span> <span class="plan__was">$999</span></div>
+            <ul class="plan__list">
+              <li>All 9 modules &middot; 6+ hours video</li>
+              <li>120+ prompt templates</li>
+              <li>Workbook &amp; capstone projects</li>
+              <li>Monthly live Q&amp;A</li>
+              <li>Lifetime updates</li>
+              <li>Certificate of completion</li>
+            </ul>
+            <a href="#" class="btn btn--primary btn--block" data-buy="Complete Package">Get the Complete Package</a>
+            <p class="plan__guarantee">30-day money-back guarantee</p>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">Team</h3>
+            <p class="plan__desc">Level up your whole team with seats &amp; reporting.</p>
+            <div class="plan__price"><span class="amount">$1,499</span><span class="period">5 seats</span></div>
+            <ul class="plan__list">
+              <li>Everything in Complete</li>
+              <li>5 team seats</li>
+              <li>Admin dashboard</li>
+              <li>Team workshop session</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block" data-buy="Team">Choose Team</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="accordion">
+          <details class="reveal"><summary>Do I need any technical background?</summary><p>Not at all. PromptForge starts from first principles. If you can type a message to a chatbot, you're ready. By module 8 you'll be designing advanced workflows — but we get you there step by step.</p></details>
+          <details class="reveal"><summary>Which AI models does this cover?</summary><p>The frameworks are model-agnostic and work everywhere, with specific tactics for GPT, Claude, and Gemini. We update the course whenever major new models ship.</p></details>
+          <details class="reveal"><summary>How long do I have access?</summary><p>Forever. The Complete Package and Team plans include lifetime access and all future updates at no extra cost.</p></details>
+          <details class="reveal"><summary>Is there a guarantee?</summary><p>Yes — a 30-day, no-questions-asked money-back guarantee. If it's not for you, we'll refund you in full.</p></details>
+          <details class="reveal"><summary>Can I expense this or buy for my team?</summary><p>Absolutely. The Team plan includes 5 seats, an admin dashboard, and a live workshop. We can also provide an invoice for reimbursement.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta">
+      <div class="container cta__inner reveal">
+        <h2>Start writing prompts that actually work.</h2>
+        <p>Join 12,400+ learners. Lifetime access, 30-day guarantee, instant start.</p>
+        <a href="#" class="btn btn--primary btn--lg" data-buy="Complete Package">Get PromptForge today</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="brand"><span class="brand__mark" aria-hidden="true"></span><span class="brand__name">PromptForge</span></a>
+        <p class="muted">Master the art of AI prompting — one framework at a time.</p>
+      </div>
+      <div class="footer__col"><h4>Course</h4><a href="#features">What you'll learn</a><a href="#curriculum">Curriculum</a><a href="#pricing">Pricing</a></div>
+      <div class="footer__col"><h4>Company</h4><a href="#">About</a><a href="#">Blog</a><a href="#">Contact</a></div>
+      <div class="footer__col"><h4>Legal</h4><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Refunds</a></div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 PromptForge. All rights reserved.</span>
+      <span>Built with ♥ for curious minds.</span>
+    </div>
+  </footer>
+
+  <!-- Buy modal -->
+  <div class="modal" id="buy-modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" data-close aria-label="Close">×</button>
+      <h3 id="modal-title">Ready to purchase?</h3>
+      <p>You selected the <strong id="modal-plan">Complete Package</strong>. To complete your order, contact us at:</p>
+      <a href="mailto:info@promptgeeier.com?subject=PromptForge%20Purchase%20Request" class="modal__email" id="modal-email">info@promptgeeier.com</a>
+      <p class="modal__hint">Include the package name in your email and we'll send payment details right away.</p>
+      <div class="modal__actions">
+        <a href="mailto:info@promptgeeier.com?subject=PromptForge%20Purchase%20Request" class="btn btn--primary btn--block">Email to purchase</a>
+        <button type="button" class="btn btn--ghost btn--block" id="copy-email">Copy email address</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
